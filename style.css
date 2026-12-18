@@ -233,3 +233,13 @@ body::after{
 @media(hover:hover){.sectionHead a:hover{background:#381311}.sectionHead a:hover span{transform:translateY(3px)}}
 @media(max-width:700px){.sectionHead a{padding:0 10px;gap:6px;min-height:44px}.sectionHead{gap:10px}}
 @media(max-width:375px){.sectionHead h2{font-size:6.6vw}}
+
+/* The joined zipper runs at x=912 on a 1774px-wide photograph.
+   Anchor the crop and zoom to that seam, including on portrait screens. */
+.photos img:nth-child(2){
+  object-position:51.41% center;
+  transform-origin:51.41% center;
+  translate:-1.41% 0;
+  scale:1.088;
+}
+.photos img:nth-child(2).active{scale:1.055}
