@@ -1,0 +1,293 @@
+{
+  "brand": "HELLDAWN",
+  "drop": "DISTRICT 78",
+  "city": "Санкт-Петербург",
+  "currency": "RUB",
+  "logo": "images/logo.webp",
+  "detail": "images/embroidery.webp",
+  "colors": {
+    "black": "Чёрный",
+    "grey-melange": "Серый меланж"
+  },
+  "sets": {
+    "price": 9499,
+    "separate": 9798,
+    "saving": 299,
+    "options": [
+      {
+        "top": "heavy-hoodie-black",
+        "bottom": "heavy-pants-a-black"
+      },
+      {
+        "top": "heavy-hoodie-grey-melange",
+        "bottom": "heavy-pants-a-grey-melange"
+      },
+      {
+        "top": "heavy-hoodie-black",
+        "bottom": "heavy-pants-b-black"
+      },
+      {
+        "top": "heavy-hoodie-grey-melange",
+        "bottom": "heavy-pants-b-grey-melange"
+      },
+      {
+        "top": "heavy-zip-black",
+        "bottom": "heavy-pants-a-black"
+      },
+      {
+        "top": "heavy-zip-grey-melange",
+        "bottom": "heavy-pants-a-grey-melange"
+      },
+      {
+        "top": "heavy-zip-black",
+        "bottom": "heavy-pants-b-black"
+      },
+      {
+        "top": "heavy-zip-grey-melange",
+        "bottom": "heavy-pants-b-grey-melange"
+      },
+      {
+        "top": "essential-hoodie-black",
+        "bottom": "essential-pants-black"
+      },
+      {
+        "top": "essential-hoodie-grey-melange",
+        "bottom": "essential-pants-grey-melange"
+      },
+      {
+        "top": "essential-zip-black",
+        "bottom": "essential-pants-black"
+      },
+      {
+        "top": "essential-zip-grey-melange",
+        "bottom": "essential-pants-grey-melange"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "heavy-hoodie",
+      "name": "Heavy Hoodie",
+      "collection": "Heavy",
+      "kind": "hoodie",
+      "price": 4599,
+      "description": "Утеплённое худи с карманом кенгуру. На груди крупная вышивка HELLDAWN / DISTRICT 78 тёмным графитом.",
+      "variants": [
+        {
+          "sku": "heavy-hoodie-black",
+          "color": "black",
+          "image": "images/heavy-hoodie.webp",
+          "crop": [
+            48,
+            0,
+            866,
+            853
+          ]
+        },
+        {
+          "sku": "heavy-hoodie-grey-melange",
+          "color": "grey-melange",
+          "image": "images/heavy-hoodie.webp",
+          "crop": [
+            48,
+            835,
+            866,
+            886
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heavy-zip",
+      "name": "Heavy Zip Hoodie",
+      "collection": "Heavy",
+      "kind": "zip",
+      "price": 4599,
+      "description": "Утеплённая зипка. Небольшая вышивка на груди и объёмные буквы на рукаве в тон ткани.",
+      "variants": [
+        {
+          "sku": "heavy-zip-black",
+          "color": "black",
+          "image": "images/zip.jpg",
+          "crop": [
+            60,
+            0,
+            767,
+            814
+          ]
+        },
+        {
+          "sku": "heavy-zip-grey-melange",
+          "color": "grey-melange",
+          "image": "images/zip.jpg",
+          "crop": [
+            60,
+            887,
+            767,
+            834
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heavy-pants-a",
+      "name": "Heavy Sweatpants A",
+      "collection": "Heavy",
+      "kind": "pants",
+      "price": 5199,
+      "description": "Утеплённые широкие штаны с утяжками и маленькой вышивкой на бедре. Большой логотип с низким рельефом переходит с передней части бедра на бок.",
+      "variants": [
+        {
+          "sku": "heavy-pants-a-black",
+          "color": "black",
+          "image": "images/heavy-pants-a.webp",
+          "crop": [
+            18,
+            0,
+            811,
+            852
+          ]
+        },
+        {
+          "sku": "heavy-pants-a-grey-melange",
+          "color": "grey-melange",
+          "image": "images/heavy-pants-a.webp",
+          "crop": [
+            23,
+            852,
+            798,
+            897
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heavy-pants-b",
+      "name": "Heavy Sweatpants B",
+      "collection": "Heavy",
+      "kind": "pants",
+      "price": 5199,
+      "description": "Утеплённые широкие штаны с утяжками и маленькой вышивкой на бедре. Вдоль штанины идут объёмные буквы HELLDAWN в тон ткани.",
+      "variants": [
+        {
+          "sku": "heavy-pants-b-black",
+          "color": "black",
+          "image": "images/heavy-pants-b.webp",
+          "crop": [
+            18,
+            0,
+            811,
+            852
+          ]
+        },
+        {
+          "sku": "heavy-pants-b-grey-melange",
+          "color": "grey-melange",
+          "image": "images/heavy-pants-b.webp",
+          "crop": [
+            23,
+            852,
+            798,
+            897
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essential-hoodie",
+      "name": "Essential Hoodie",
+      "collection": "Essential",
+      "kind": "hoodie",
+      "price": 4599,
+      "description": "Худи без начёса. В центре груди надпись HELLDAWN / SAINT PETERSBURG и миниатюрный мост.",
+      "variants": [
+        {
+          "sku": "essential-hoodie-black",
+          "color": "black",
+          "image": "images/essential.webp",
+          "crop": [
+            84,
+            0,
+            476,
+            484
+          ]
+        },
+        {
+          "sku": "essential-hoodie-grey-melange",
+          "color": "grey-melange",
+          "image": "images/essential.webp",
+          "crop": [
+            81,
+            485,
+            477,
+            510
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essential-zip",
+      "name": "Essential Zip Hoodie",
+      "collection": "Essential",
+      "kind": "zip",
+      "price": 4599,
+      "description": "Зипка без начёса с небольшим знаком на груди. Металлическая молния и два кармана.",
+      "variants": [
+        {
+          "sku": "essential-zip-black",
+          "color": "black",
+          "image": "images/essential.webp",
+          "crop": [
+            562,
+            0,
+            456,
+            486
+          ]
+        },
+        {
+          "sku": "essential-zip-grey-melange",
+          "color": "grey-melange",
+          "image": "images/essential.webp",
+          "crop": [
+            561,
+            487,
+            457,
+            508
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essential-pants",
+      "name": "Essential Sweatpants",
+      "collection": "Essential",
+      "kind": "pants",
+      "price": 5199,
+      "description": "Очень широкие штаны без начёса с утяжками внизу. На чёрной паре светлый кант, серый меланж без канта.",
+      "variants": [
+        {
+          "sku": "essential-pants-black",
+          "color": "black",
+          "image": "images/essential.webp",
+          "crop": [
+            1034,
+            0,
+            420,
+            495
+          ]
+        },
+        {
+          "sku": "essential-pants-grey-melange",
+          "color": "grey-melange",
+          "image": "images/essential.webp",
+          "crop": [
+            1026,
+            499,
+            435,
+            518
+          ]
+        }
+      ]
+    }
+  ]
+}

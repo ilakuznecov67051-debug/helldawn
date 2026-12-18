@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HELLDAWN — District 78</title>
+<meta name="description" content="Петербургская уличная одежда. Собери комплект из коллекций Heavy и Essential.">
+<meta name="theme-color" content="#d5cfc5"><meta property="og:image" content="images/campaign.jpg">
+<link rel="icon" href="images/logo.webp"><link rel="stylesheet" href="style.css">
+<script type="module" src="shop.js"></script></head>
+<body id="home">
+<header><nav><a href="#pieces">Каталог</a><a href="#builder">Собери комплект</a></nav>
+<a href="#home" class="brand"><img width="260" height="158" src="images/logo.webp" alt="HELLDAWN District 78"></a>
+<button data-do="cart" class="bag"><svg width="21" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M4 7h16l1 15H3zM8 9V6a4 4 0 0 1 8 0v3"/></svg><span id="cart">Корзина (0)</span></button></header>
+<main>
+<section class="hero" aria-label="Лукбук">
+<div class="photos"><img class="active" src="images/campaign.jpg" alt="Чёрное худи и серое зип-худи Heavy на бордовом ковре" fetchpriority="high"><img src="images/embroidery.webp" alt="Вышивка на худи крупным планом"></div>
+<div class="headline"><small>HELLDAWN &nbsp; / &nbsp; САНКТ-ПЕТЕРБУРГ</small><h1>DISTRICT 78</h1>
+<a class="cta" href="#builder">Собери комплект <span>↓</span></a></div>
+<button id="autoplay" data-do="pause" aria-label="Приостановить смену кадров"><i></i></button>
+</section>
+<section id="builder"><div class="sectionHead"><h2>Собери комплект</h2><a href="#pieces">По отдельности <span aria-hidden="true">↓</span></a></div>
+<div class="build"><div id="stage"></div><div class="controls">
+<div id="options"></div>
+<div class="price">9 499 ₽ <s>9 798 ₽</s></div>
+<button class="primary" data-do="size">В корзину <span>＋</span></button>
+</div></div></section>
+<section id="pieces" tabindex="-1" aria-label="Одежда по отдельности">
+<article><div><h2>Худи и зип-худи</h2><p>4 599 ₽</p></div><button data-do="category:tops">Выбрать худи</button></article>
+<article><div><h2>Штаны</h2><p>5 199 ₽</p></div><button data-do="category:pants">Выбрать штаны</button></article>
+</section></main><footer><span>HELLDAWN © 2026</span><span>САНКТ-ПЕТЕРБУРГ</span><a class="to-top" href="#home" aria-label="Вернуться наверх" title="Наверх"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 11 12 4 19 11M12 4V21"/></svg></a></footer>
+<dialog id="drawer" aria-labelledby="title"><div class="cap"><h2 id="title"></h2><button aria-label="Закрыть" data-do="close">×</button></div><div id="pane"></div></dialog></body></html>
+
